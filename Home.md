@@ -2,9 +2,9 @@
 ## Research Progress  
 | **Month** | **Research Task** | **Status** | **Notes** |
 | --- | --- | --- |--- |
-| **March** | 1. Write paper: Joglo <br> 2. Review Conference & Submit | `Todo` <br> `Todo`| |
-| **April** | 1. Submit Local Journal <br> 2. Write paper: Game Pacing | `Todo` <br> `Todo` | |
-| **May** | TBD | | |
+| **March** | 1. Write paper: Joglo <br> ~2. Review Conference & Submit~ | `Doing` <br> `Done`| |
+| **April** | ~1. Submit Local Journal~ <br> 2. Write paper: Game Pacing | `Done` <br> `Pending` | |
+| **May** | 1. Finish paper Joglo | `Todo` | |
 | **June** | TBD | | |
 | **May** | TBD | | |
 | **June** | TBD | | |
@@ -20,10 +20,6 @@
 | ... | ... | ... | ... |
 
 ## Routines
-| **Month** | **Learning** | **Status** | **Notes** |
-| --- | --- | --- | --- |
-| **March** | 1. Mandarin [biweekly] <br> 2. English [biweekly] <br> 3. Business [biweekly] | `Todo` <br> `Todo` <br> `Todo` | |
-| **April** | 1. Mandarin [biweekly] <br> 2. English [biweekly] <br> 3. Business [biweekly] | `Todo` <br> `Todo` <br> `Todo` | |
-| **May** | 1. Mandarin [biweekly] <br> 2. English [biweekly] <br> 3. Business [biweekly] | `Todo` <br> `Todo` <br> `Todo` | |
-| **June** | 1. Mandarin [biweekly] <br> 2. English [biweekly] <br> 3. Business [biweekly] | `Todo` <br> `Todo` <br> `Todo` | |
-| ... | ... | ... | ... |
+* Mandarin 
+* English 
+* Business 
