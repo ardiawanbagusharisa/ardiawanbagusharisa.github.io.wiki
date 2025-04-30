@@ -106,3 +106,91 @@ ID | Title | Description | Priority
   * UI design 
 
 Then, repeat step 3 and redefine the goals etc. 
+
+## Study Case: Agile with Kanban in 2D Game Development
+
+**1. Kanban Basics** 
+* No sprints, just continuous flow, flexible 
+* Work In Progress (WIP) limits: Keep team focused, avoid task overload
+* Kanban Board: Visualize progress. Ex: Trello, Notion, GitHub Project 
+* Cons: May lose structure without a clear goal per time frame
+
+Backlog | To do | In-progress | Review | Done  
+-- | -- | -- | --  | --  
+| #5 Animations <br> #6 SFX <br> #7 VFX |  #3 UI | #1 Player actions | #4 Arena  | #2 Dummy NPC
+
+**2. Task Ownership**
+* Anyone pulls from To Do when their WIP slots are free
+* Once done, tasks move to Review (peer tested by another dev)
+* After review/QA, tasks move to Done 
+* or, task can be assigned by PM 
+
+## Scrum vs Kanban: When to use?
+Situation | Best Model
+-- | --
+You want clear goals every 2 weeks, defined roles, ceremonies. | ✅ Scrum
+You want continuous delivery, more flexibility, less planning overhead. | ✅ Kanban
+
+*You can also use ScrumBan (hybrid) if your team evolves over time. 
+
+---
+
+# DevOps. 
+
+DevOps is a culture, set of practices, and toolchain that integrates development (Dev) and operations (Ops) teams to enable:
+* Faster, more reliable software delivery
+* Automation of build, test, deploy, and monitor pipelines
+* Continuous Integration (CI) and Continuous Delivery/Deployment (CD)
+
+> While Agile focuses on how software is developed, DevOps focuses on how software is built, tested, delivered, and maintained.
+
+**DevOps Lifecycle (Continuous Loop)**  
+`PLAN → DEVELOP → BUILD → TEST → RELEASE → DEPLOY → OPERATE → MONITOR → (feedback back to PLAN)`. 
+
+Stage | Description | Tools
+-- | -- | --
+Plan | Define features and priorities | Jira, Azure Boards
+Develop | Write code, collaborate | Git, GitHub, GitLab
+Build | Compile, package | MSBuild, Maven, Gradle
+Test | Automated/unit/integration tests | NUnit, xUnit, Selenium
+Release | Prep for deployment | Octopus Deploy, GitHub Actions
+Deploy | Push to production | Docker, Kubernetes, Azure Pipelines
+Operate | Keep system running | Kubernetes, AWS, Azure
+Monitor | Track errors, performance | Prometheus, Grafana, ELK Stack 
+
+**When to Use DevOps**
+* When you're ready to automate deployment, testing, and scaling.
+* When you're managing cloud infrastructure or containerized apps. 
+* Ideal for microservices, cloud-native, or always-on systems. 
+* Focus is on reliability, uptime, automation, and monitoring. 
+
+--- 
+
+# Agile vs DevOps
+
+**Differences**  
+Feature | Agile | DevOps
+-- | -- | --
+Focus | Development process | Delivery & operations pipeline
+Goal | Deliver working software quickly | Deliver software and ensure it runs smoothly
+Teams | Dev-centric | Dev + Ops + QA + Infra
+Feedback loops | From stakeholders & users | From monitoring & infrastructure
+Deliverable | Working, tested features | Deployable, reliable software
+Tools | Jira, Trello, Kanban boards | Git, Docker, Jenkins, Kubernetes
+Frequency | Iterations/sprints | Continuous delivery
+
+> Agile is about how you build; DevOps is about how you ship and run. 
+
+**When to use Agile and DevOps** 
+
+> Best practice: Use Agile for development and DevOps for delivery.
+
+Example:  
+1. You work in sprints (Agile) to develop your Unity sumobot game. You also set up a CI/CD pipeline (DevOps) to automatically:
+2. Run unit tests after each Git push
+3. Build your WebGL version
+4. Deploy to itch.io or Firebase hosting
+5. Alert you via Slack if something fails
+
+*Fast, incremental progress (Agile).  
+*Reliable, automated delivery (DevOps).  
