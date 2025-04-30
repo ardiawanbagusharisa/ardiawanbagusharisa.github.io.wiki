@@ -183,14 +183,14 @@ Frequency | Iterations/sprints | Continuous delivery
 
 **When to use Agile and DevOps** 
 
-> Best practice: Use Agile for development and DevOps for delivery.
-
 Example:  
 1. You work in sprints (Agile) to develop your Unity sumobot game. You also set up a CI/CD pipeline (DevOps) to automatically:
 2. Run unit tests after each Git push
 3. Build your WebGL version
 4. Deploy to itch.io or Firebase hosting
 5. Alert you via Slack if something fails
+
+> Best practice: Use Agile for development and DevOps for delivery.
 
 *Fast, incremental progress (Agile).  
 *Reliable, automated delivery (DevOps).  
