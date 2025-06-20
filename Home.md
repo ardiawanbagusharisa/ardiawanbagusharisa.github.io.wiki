@@ -5,7 +5,7 @@
 | **March** | ~1. Write paper: Joglo~ <br> ~2. Review Conference & Submit~ | `Done` <br> `Done`| |
 | **April** | ~1. Submit Local Journal~ <br> 2. Write paper: Game Pacing | `Done` <br> `Pending` | |
 | **May** | ~1. Finish paper Joglo~ | `Done` | |
-| **June** | 1. MVP Sumobot <br> 2. NPC AI implementation | `Todo` <br> `Todo` | |
+| **June** | 1. MVP Sumobot <br> 2. NPC AI implementation <br> 3. Learn Unreal | `Todo` <br> `Todo` <br> `Todo` | |
 | **July** | 1. Tune Up AI NPC & Experiment <br> 2. Implement SLM | `Todo` <br> `Todo` | |
 | **August** | TBD | | |
 | ... | ... | ... | ... | 
